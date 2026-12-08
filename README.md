@@ -2,7 +2,7 @@
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://TU-APP-STREAMLIT.streamlit.app)
 
-> **Dashboard publicado en Streamlit Community Cloud:** [https://TU-APP-STREAMLIT.streamlit.app](https://TU-APP-STREAMLIT.streamlit.app) *(reemplazar con tu URL real después de hacer Deploy en `share.streamlit.io`)*
+> **Dashboard publicado en Streamlit Community Cloud:** [[https://TU-APP-STREAMLIT.streamlit.app](https://TU-APP-STREAMLIT.streamlit.app)](https://dashboard-en-app-lc3ygfc88rqr2gaqxzvyxf.streamlit.app/)
 
 ## Descripción del proyecto
 
