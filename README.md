@@ -1,8 +1,8 @@
 # Análisis de Rotación y Retención de Talento (IBM HR Analytics)
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://TU-APP-STREAMLIT.streamlit.app)
+https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
 
-> **Dashboard publicado en Streamlit Community Cloud:** [[https://TU-APP-STREAMLIT.streamlit.app](https://TU-APP-STREAMLIT.streamlit.app)](https://dashboard-en-app-lc3ygfc88rqr2gaqxzvyxf.streamlit.app/)
+> **Dashboard publicado en Streamlit Community Cloud:** https://dashboard-en-app-lc3ygfc88rqr2gaqxzvyxf.streamlit.app/
 
 ## Descripción del proyecto
 
@@ -12,10 +12,6 @@ Para el análisis se utilizó el conjunto de datos **IBM HR Analytics Employee A
 
 A diferencia de un informe estático, el tablero permite filtrar dinámicamente por departamento, estado de rotación, realización de horas extra, rango de edad e ingreso mensual, recalculando automáticamente los indicadores clave, las visualizaciones y las pruebas estadísticas.
 
-## Captura del dashboard
-
-![Captura del dashboard funcionando](captura_dashboard.png)
-*(Nota: antes de entregar, guarda tu captura de pantalla con el nombre `captura_dashboard.png` en este repositorio para que se visualice aquí).*
 
 ## Hallazgos principales del EDA
 
